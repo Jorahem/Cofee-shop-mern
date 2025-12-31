@@ -1,0 +1,65 @@
+.hero {
+    background: linear-gradient(135deg, rgba(107, 68, 35, 0.95), rgba(62, 39, 35, 0.95)),
+        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600') center/cover;
+    color: white;
+    padding: 8rem 0;
+    text-align: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(3rem, 6vw, 5rem);
+    margin-bottom: 1.5rem;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.features {
+    padding: 4rem 0;
+}
+
+.feature-card {
+    text-align: center;
+    padding: 2rem;
+    transition: var(--transition-base);
+}
+
+.feature-card svg {
+    color: var(--gold);
+    margin: 0 auto 1rem;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.featured-products {
+    min-height: 500px;
+}
+
+.cta-section h2 {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.cta-section p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.125rem;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 4rem 0;
+    }
+}
